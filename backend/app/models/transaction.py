@@ -45,7 +45,7 @@ class Transaction(Base):
     amount: Mapped[float] = mapped_column(Numeric(19, 4), nullable=False)
 
     # direction: "credit" = money in, "debit" = money out
-    direction: Mapped[str] = mapped_column(String(10), nullable=False)
+    direction: Mapped[str] = mapped_column(String(20), nullable=False)
 
     currency: Mapped[str] = mapped_column(String(3), default="RSD")
     balance_after: Mapped[float] = mapped_column(
